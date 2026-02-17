@@ -48,6 +48,10 @@ renderButtons();
   }
 
   
+const showProductDetails = (product) => {
+    alert(`Title: ${product.title}\nPrice: $${product.price}\nDescription: ${product.description}`);
+  } 
+
 
 
   const displayProducts = (products) => {
@@ -91,11 +95,11 @@ renderButtons();
         </h2>
 
         <!-- Price -->
-        <p class="font-bold text-lg mb-4 px-4">$${product.price}</p>
+        <p class="font-bold text-lg mb-4 px-4">${product.price}</p>
 
         <!-- Buttons (stick to bottom) -->
         <div class="mt-auto flex gap-2 px-4 mb-4">
-          <button class="flex-1 border rounded-lg py-2 text-sm text-gray-600 hover:bg-gray-100">
+          <button class=" details-btn flex-1 border rounded-lg py-2 text-sm text-gray-600 hover:bg-gray-100">
             Details
           </button>
 
@@ -107,6 +111,9 @@ renderButtons();
       </div>
     </div>
   `;
+const detailsBtn = productCard.querySelector('.details-btn');
+detailsBtn.addEventListener('click', () => showProductDetails(product)); 
+
 
   productContainer.appendChild(productCard);
 });
