@@ -11,7 +11,7 @@
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" 
     rel="stylesheet" 
     type="text/css" />
-    
+
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
     <!--Custom CSS-->
@@ -20,6 +20,314 @@
 
 </head>
 <body>
+
+
+<header class="bg-base100 shadow-sm">
+    <!--Navbar-->
+    <div class="container item-center mx-auto px-1 ">
+        <div class="navbar ">
+            <div class="navbar-start">
+                <a class="text-[#8100D1] text-lg font-bold" href="index.html">SwiftCart</a>
+            </div>
+        
+            <div  class="navbar-center hidden lg:flex">
+                <ul class="menu menu-horizontal px-1">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="product.html">Product</a></li>
+                    <li><a>About</a></li>
+                    <li><a>Contact</a></li>
+                </ul>
+            </div>
+        
+            <div  class="navbar-end">
+                    <div class="card-actions">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+            </div>
+            
+            <div class="dropdown">
+                <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+                </div>
+                    <ul
+                        tabindex="-1"
+                        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="product.html">Product</a>
+                        <li><a>About</a></li>
+                        <li><a>Contact</a></li>
+                    </ul>
+            </div>
+        </div>
+    </div>
+    <!--Navbar end-->
+</header>
     
+    <!--Hero Section-->
+    <section class ="hero-section" >
+        <div class="hero min-h-screen" style="background-image: url(Assit/banner-image.png);">
+    <div class="hero-overlay"></div>
+    <div class="hero-content text-neutral-content w-full justify-start">
+        <div class="max-w-md">
+        <h1 class="mb-5 text-4xl font-bold">Best Collection For You.</h1>
+        <p class="mb-5">
+        Discover our exclusive collection of products that cater to your every need. From trendy fashion to cutting-edg technology, we have it all.
+        </p>
+        <button class="btn text-white border-none" style="background-color: #8100D1;"><a href="product.html">Shop Now</a></button>
+        </div>
+    </div>
+    </div>
+</section>
+
+
+    <!--body section-->
+
+    <section class="body-section">
+        <div class="container item-start mx-auto px-1">
+            <div class="text-start mb-12 pt-10">  
+            <h2 class="text-3xl font-bold mb-6">Why Choose Us?</h2>
+            <p class="mb-6">At SwiftCart, we are committed to providing you with an exceptional shopping experience.</p> 
+            </div>  
+
+            <!--Feature Section-->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 pt-5">
+                <!-- Feature Card 1 -->
+                <div class="card bg-base-100 shadow-xl">
+                    <div class="card-body items-start text-start">
+                        <i class="fa-solid fa-truck-fast text-4xl mb-4" style="color: #8100D1;"></i>
+                        <h2 class="card-title">Fast Delivery</h2>
+                        <p>Get your products delivered to your doorstep in record time with our efficient shipping services.</p>
+                    </div>  
+                </div>
+                <!-- Feature Card 2 -->
+                <div class="card bg-base-100 shadow-xl">
+                    <div class="card-body items-start text-start">
+                        <i class="fa-solid fa-headset text-4xl mb-4" style="color: #8100D1;"></i>
+                        <h2 class="card-title">24/7 Support</h2>
+                        <p>Our dedicated support team is available around the clock to assist you with any inquiries or issues you may have.</p>
+                    </div>  
+                </div>  
+
+                <!-- Feature Card 3 --> 
+                <div class="card bg-base-100 shadow-xl">
+                    <div class="card-body items-start text-start">
+                        <i class="fa-solid fa-shield-halved text-4xl mb-4" style="color: #8100D1;"></i>
+                        <h2 class="card-title">Secure Payment</h2>
+                        <p>Shop with confidence knowing that your payment information is protected with our secure payment gateway.</p>
+                    </div>  
+                </div>
+               
+                <!-- Feature Card 4 -->
+                <div class="card bg-base-100 shadow-xl">
+                    <div class="card-body items-start text-start">
+                        <i class="fa-solid fa-thumbs-up text-4xl mb-4" style="color: #8100D1;"></i>
+                        <h2 class="card-title">Easy Returns</h2>
+                        <p>Our hassle-free return policy allows you to return products easily within 30 days of purchase.</p>
+                    </div>
+                </div>
+            </div>  
+
+            <!--Product Section-->
+            <div class="text-start mb-12 pt-10">
+            <h2 class="text-3xl font-bold mb-6">Treanding Now</h2>
+            </div> 
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mx-auto pt-5 px-1">
+                <!-- Product Card 1 -->
+                <div class="card bg-base-100 shadow-xl">
+                    <figure><img src="Assit/cloths-men/Product1.jpg" alt="Product 1" /></figure>
+                     <div class="flex justify-between items-center mb-2 px-4 pt-4">
+                        <span class="text-xs bg-blue-100 text-blue-600 px-2 py-1 rounded-full">
+                        Men's Clothing
+                        </span>
+
+                        <div class="flex items-center text-sm text-gray-500">
+                        <span class="text-yellow-400 mr-1">★</span>
+                        3.9 (120)
+                        </div>
+                    </div>
+
+                        <!-- Product Title -->
+                        <h2 class="font-semibold text-gray-800 text-sm mb-2 px-4"> 
+                            Fjallraven - Foldsack No. 1 Backpack, ...
+                        </h2>
+
+                        <!-- Price -->
+                        <p class="font-bold text-lg mb-4 px-4">$109.95</p>
+                        <!-- Buttons -->
+                        <div class="flex gap-2 px-4 mb-4">
+                            <button class="flex-1 border rounded-lg py-2 text-sm text-gray-600 hover:bg-gray-100">
+                            Details
+                            </button>
+
+                            <button class="flex-1 rounded-lg py-2 text-sm text-white"
+                                    style="background-color:#8100D1;">
+                            Add
+                            </button>
+                        </div>
+                </div>
+
+                 <!-- Product Card 2 -->
+
+                 <div class="card bg-base-100 shadow-xl">
+                    <figure><img src="Assit/cloths-men/Product1.jpg" alt="Product 1" /></figure>
+                     <div class="flex justify-between items-center mb-2 px-4 pt-4">
+                        <span class="text-xs bg-blue-100 text-blue-600 px-2 py-1 rounded-full">
+                        Men's Clothing
+                        </span>
+
+                        <div class="flex items-center text-sm text-gray-500">
+                        <span class="text-yellow-400 mr-1">★</span>
+                        3.9 (120)
+                        </div>
+                    </div>
+
+                        <!-- Product Title -->
+                        <h2 class="font-semibold text-gray-800 text-sm mb-2 px-4"> 
+                            Fjallraven - Foldsack No. 1 Backpack, ...
+                        </h2>
+
+                        <!-- Price -->
+                        <p class="font-bold text-lg mb-4 px-4">$109.95</p>
+                        <!-- Buttons -->
+                        <div class="flex gap-2 px-4 mb-4">
+                            <button class="flex-1 border rounded-lg py-2 text-sm text-gray-600 hover:bg-gray-100">
+                            Details
+                            </button>
+
+                            <button class="flex-1 rounded-lg py-2 text-sm text-white"
+                                    style="background-color:#8100D1;">
+                            Add
+                            </button>
+                        </div>
+                </div>
+
+                    <!-- Product Card 3 -->
+    
+                    <div class="card bg-base-100 shadow-xl">
+                    <figure><img src="Assit/cloths-men/Product1.jpg" alt="Product 1" /></figure>
+                     <div class="flex justify-between items-center mb-2 px-4 pt-4">
+                        <span class="text-xs bg-blue-100 text-blue-600 px-2 py-1 rounded-full">
+                        Men's Clothing
+                        </span>
+
+                        <div class="flex items-center text-sm text-gray-500">
+                        <span class="text-yellow-400 mr-1">★</span>
+                        3.9 (120)
+                        </div>
+                    </div>
+
+                        <!-- Product Title -->
+                        <h2 class="font-semibold text-gray-800 text-sm mb-2 px-4"> 
+                            Fjallraven - Foldsack No. 1 Backpack, ...
+                        </h2>
+
+                        <!-- Price -->
+                        <p class="font-bold text-lg mb-4 px-4">$109.95</p>
+                        <!-- Buttons -->
+                        <div class="flex gap-2 px-4 mb-4">
+                            <button class="flex-1 border rounded-lg py-2 text-sm text-gray-600 hover:bg-gray-100">
+                            Details
+                            </button>
+
+                            <button class="flex-1 rounded-lg py-2 text-sm text-white"
+                                    style="background-color:#8100D1;">
+                            Add
+                            </button>
+                        </div>
+                </div>
+                
+                    <!-- Product Card 4 -->
+    
+                    <div class="card bg-base-100 shadow-xl">
+                    <figure><img src="Assit/cloths-men/Product1.jpg" alt="Product 1" /></figure>
+                     <div class="flex justify-between items-center mb-2 px-4 pt-4">
+                        <span class="text-xs bg-blue-100 text-blue-600 px-2 py-1 rounded-full">
+                        Men's Clothing
+                        </span>
+
+                        <div class="flex items-center text-sm text-gray-500">
+                        <span class="text-yellow-400 mr-1">★</span>
+                        3.9 (120)
+                        </div>
+                    </div>
+
+                        <!-- Product Title -->
+                        <h2 class="font-semibold text-gray-800 text-sm mb-2 px-4"> 
+                            Fjallraven - Foldsack No. 1 Backpack, ...
+                        </h2>
+
+                        <!-- Price -->
+                        <p class="font-bold text-lg mb-4 px-4">$109.95</p>
+                        <!-- Buttons -->
+                        <div class="flex gap-2 px-4 mb-4">
+                            <button class="flex-1 border rounded-lg py-2 text-sm text-gray-600 hover:bg-gray-100">
+                            Details
+                            </button>
+
+                            <button class="flex-1 rounded-lg py-2 text-sm text-white"
+                                    style="background-color:#8100D1;">
+                            Add
+                            </button>
+                        </div>
+                </div>
+    </section>
+
+
+<section class="footer-section w-full bg-[#192126] text-white pt-10 pb-5 px-1 ">
+      <footer class="footer sm:footer-horizontal container item-start mx-auto px-1 py-10" style="background-color: #192126;" >
+         <aside class="mx-auto">
+            <p  class="mb-4 text-start w-full lg:w-1/2 mx-auto px-1 lg:px-0 ">
+            <span class="text-2xl font-bold text-[#8100D1] ">SwiftCart</span>
+            <br />
+            Your one-stop shop for all your needs. We offer a wide range of products at unbeatable prices, ensuring a seamless shopping experience for our customers.
+            </p>
+        </aside>
+  <nav class="mx-auto" >
+    <h6 class="footer-title">Services</h6>
+    <a class="link link-hover">Branding</a>
+    <a class="link link-hover">Design</a>
+    <a class="link link-hover">Marketing</a>
+    <a class="link link-hover">Advertisement</a>
+  </nav>
+  <nav class="mx-auto">
+    <h6 class="footer-title">Company</h6>
+    <a class="link link-hover">About us</a>
+    <a class="link link-hover">Contact</a>
+    <a class="link link-hover">Jobs</a>
+    <a class="link link-hover">Press kit</a>
+  </nav>
+  
+  <form class="mx-auto w-full lg:w-1/2 px-1 lg:px-0">
+    <h6 class="footer-title">Subcribe to our Newsletter</h6>
+    <fieldset class="w-80">
+      <div class="join">
+        <input
+          type="text"
+          placeholder="Enter your email address"
+          class="input input-bordered join-item" />
+        <button class="btn btn-primary join-item">Subscribe</button>
+      </div>
+    </fieldset>
+  </form>
+  
+</footer>
+
+<div class="mx-auto w-full lg:w-1/2 px-1 lg:px-0 flex justify-between items-center">
+   
+    <p class="text-start text-sm text-gray-400 ">
+      &copy; 2024 SwiftCart. All rights reserved.
+    </p>
+    <p class="text-end  text-sm text-gray-400">
+        <i class="fa-brands fa-facebook-f mx-2"></i>
+        <i class="fa-brands fa-twitter mx-2"></i>
+        <i class="fa-brands fa-instagram mx-2"></i>
+        <i class="fa-brands fa-linkedin-in mx-2"></i>
+        <i class="fa-brands fa-pinterest mx-2"></i>
+    </p>
+  </div>
+</section>
+  
+<script src="script.js"></script>
 </body>
 </html>

@@ -1,0 +1,15 @@
+
+.catagory .ul{  
+    display: flex;
+    gap: 20px;
+
+}
+.catagory .ul li{
+    list-style: none;
+    font-size: 18px;
+    font-weight: 500;
+    color: #333;
+    cursor: pointer;
+}
+
+
